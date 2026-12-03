@@ -1,0 +1,24 @@
+{
+  "name": "laboratorionote",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Irene208/LaboratorioNote.js.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Irene208/LaboratorioNote.js/issues"
+  },
+  "homepage": "https://github.com/Irene208/LaboratorioNote.js#readme",
+  "dependencies": {
+    "ms": "^2.1.3"
+  }
+}
